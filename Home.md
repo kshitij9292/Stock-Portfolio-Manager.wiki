@@ -1,5 +1,5 @@
 # Stock Portfolio Manager Wiki
-
+![image](https://github.com/user-attachments/assets/3e623115-cc1d-46a7-8a5c-90cc8a8fbada)
 Welcome to the Stock Portfolio Manager Wiki! This documentation provides detailed information about the project, including installation, usage, and development guidelines.
 
 ## Pages
